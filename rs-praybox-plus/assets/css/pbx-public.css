@@ -1,0 +1,69 @@
+/* PB+ UPDATED STYLES 2.1+ [future dev] */
+#praybox hr{clear:both!important;}
+
+/* PB+ LEGACY STYLES 2.0.17 AND EARLIER */
+#praybox table.praybox {border: 0px !important; width: 100%; float: left;}
+#praybox table.praybox td {padding: 2px 8px !important;}
+#praybox tr.pb-titlerow {}
+#praybox tr.pb-datarow {border-bottom: 1px dotted #999999;}
+#praybox tr.pb-titlerow td {font-size: 13px; border: 0px !important; font-weight: bold; text-align: left; background-color: #e6e6e6;}
+#praybox tr.pb-datarow td {font-size: 13px; border: 0px !important; text-align: left; font-weight: bold;}
+#praybox tr.pb-datarow td a {color: #CC0000; font-weight: bold;}
+#praybox tr.pb-datarow td.input {text-align: center;}
+#praybox tr.pb-datarow td input[type="submit"] {font-size: 11px !important; font-weight: bold; text-transform: uppercase; margin: 0px auto;}
+#praybox tr.pb-datarow td input[type="submit"]:disabled { border: 1px solid #ddd; background-color: #f7f7f7; color: #a0a5aa; }
+#praybox tr.wppb_details_tr{display:none;}
+
+#praybox tr.pb-datarow td.pb-catimg{margin:0; padding:0; width:26px;}
+#praybox tr.pb-datarow td.pb-catimg img{margin:10px 0 0; padding:0; box-shadow:unset; width:18px; height:18px;}
+
+#praybox tr.pb-requestrow {border-bottom: 2px solid #999999;}
+#praybox tr.pb-requestrow td {font-size: 12px; font-style: italic; border: 0px !important; text-align: left;}
+#praybox tr.pb-requestrow .forms {margin: 10px 0px;}
+#praybox tr.pb-requestrow .forms form {width: 50%; float: left; text-align: center;}
+#praybox tr.pb-requestrow .forms form input[type="submit"]:disabled { border: 1px solid #ddd; background-color: #f7f7f7; color: #a0a5aa; }
+#praybox table#praisereports td {width:50%;}
+
+#praybox {float:left; width: 100%;}
+#praybox input[type="submit"] {font-size: 11px !important; font-weight: bold; text-transform: uppercase; margin: 0px auto;}
+#praybox input[type="submit"]:disabled { border: 1px solid #ddd; background-color: #f7f7f7; color: #a0a5aa; }
+#praybox div.title {margin-left: 10px; font-weight: bold; font-size: larger;}
+#praybox div.thankyou {width: 100%; float: left; font-style: italic; text-align: center; background-color: #FFFFE0; border: 1px solid #E6DB55; padding: 5px 0px; margin: 4px 0px;}
+#praybox div.intro {width: 100%; text-align: left; font-size: 13px; padding: 10px 0px;}
+#praybox div.intro ul {margin-left: 20px; font-size: 13px;}
+#praybox div.back {margin: 10px 0px; color: #CC0000; font-weight: bold; text-align: left; font-size: 12px;}
+#praybox div.back a {color: #CC0000;}
+#praybox table.details {border: 1px solid #cccccc; background-color: #e6e6e6; margin-top: 10px;}
+#praybox table.details td {border: 0px !important; font-size: 13px; padding: 4px 8px !important;}
+#praybox table.details td.label {width: 25%; font-weight: bold;}
+#praybox table.details td.label.req::after{content:' *'; color:#ff2323;}
+#praybox table.details td.response {text-align: right;}
+#praybox table.details td.content {}
+#praybox table.details td.content form.flag {float:right;}
+#praybox table.details td.content form.flag input[type="submit"] {background-color: #CC0000; color: #FFFFFF; border: 1px solid #666666; cursor: pointer; padding: 1px 2px; font-size: 10px !important;}
+
+#praybox table.subform {float:left; border: 0px; background-color: transparent; margin-top: 10px;}
+#praybox table.subform tr.poneyhot {display:none !important;}
+#praybox table.subform td {border: 0px !important; font-size: 13px; padding: 4px 8px !important; vertical-align: top;}
+#praybox table.subform td.label {width: 25%; font-weight: bold; white-space:nowrap;}
+#praybox table.subform td.label.req::after{content:' *'; color:#ff2323;}
+#praybox table.subform td.input {text-align: left;}
+#praybox table.subform td.input input[type=text], 
+#praybox table.subform td.input textarea,
+#praybox table.subform td.input select 
+	{width: 90%; font-size: 13px; max-width:25em;}
+#praybox table.subform td.checkbox {}
+#praybox table.subform td.submit {text-align: center;}
+#praybox table.subform td.submit input {}
+
+#praybox .intro {width: 100%; float: left;}
+
+#praybox .pagination {width: 100%; float: right; text-align: right; font-size: 12px; margin: 4px; color: #000000;}
+#praybox .pagination a {color: #FFFFFF; padding: 1px 3px; background-color: #999999;}
+#praybox .pagination a.active {background-color: #666666;}
+#praybox .pagination a:hover {background-color: #000000;}
+
+#praybox span.limit-note {font-size: smaller; font-weight: normal; font-style: italic;}
+
+#praybox .spinner {background: url(../images/loader.gif) no-repeat;background-size: 20px 20px;display: inline-block;visibility: hidden;vertical-align: middle;opacity: 0.7;filter: alpha(opacity=70);width: 20px;height: 20px;margin: 4px 0 0;}
+#praybox .spinner.is-active{visibility: visible;}

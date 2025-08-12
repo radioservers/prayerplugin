@@ -1,0 +1,46 @@
+#pbx-wrap{width:100%; float:left}
+#pbx-wrap h2.logo-title{background-image:url(../images/praybox-plus-logo.png); background-position:left top; background-repeat:no-repeat; padding-left:85px; line-height:80px}
+#pbx-wrap p{font-size:12px}
+#pbx-wrap h3{line-height:40px; padding:0px 20px; color:#FFF; text-shadow:-1px 1px 3px #000; box-shadow:0px 2px 4px #666; margin-top:0px; cursor:pointer;
+	background:-webkit-linear-gradient(#993F79,#701a60); /* For Safari 5.1 to 6.0 */background:-o-linear-gradient(#993F79,#701a60); 
+	/* For Opera 11.1 to 12.0 */background:-moz-linear-gradient(#993F79,#701a60); /* For Firefox 3.6 to 15 */background:linear-gradient(#993F79,#701a60); /* Standard syntax */}
+#pbx-wrap h3 span.praybox-edit a{font-size:12px; color:#FFF; font-weight:normal; margin-left:10px; cursor:pointer; text-decoration:underline}
+#pbx-wrap table th, #pbx-wrap p{padding-left:20px}
+#pbx-wrap input[type="text"], #pbx-wrap textarea{width:98%}
+#pbx-wrap table.form-table{margin-bottom:20px}
+
+.wrap form.update{width:80%; margin:10px auto; padding:5px; background-color:#F0B2B2; border:1px solid #C00; text-align:center}
+.wrap form.update p{font-weight:bold; color:#C00}
+.wrap table.form-table td table tr.headrow td{padding:4px 10px; background-color:#CCC; font-size:13px; font-weight:bold; border-spacing:0px}
+
+table.pbxdata{border-collapse:collapse; border-spacing:0px; width:100%}
+table.pbxdata tr.headrow td{padding:4px 10px; background-color:#CCC; font-size:13px; font-weight:bold; border-spacing:0px}
+table.pbxdata tr.datarow td{padding:4px 10px; font-size:12px; vertical-align:top; border-bottom:1px dotted #CCC}
+table.pbxdata .button-secondary{padding:0px 2px; margin:0px 2px 2px 0px; line-height:18px; height:20px; font-size:11px; font-weight:bold; float:left; background-color:#FFF; color:#000}
+table.form-table input[type="text"]{width:100%}
+table.form-table input[type="number"]{width:180px; margin-right:10px}
+table.form-table textarea{width:100%}
+table.form-table code{padding:10px; margin-top:5px; float:left}
+table.form-table .pb-shortcode{ padding:3px 5px 2px!important; float:unset!important; background-color:#ededed}
+
+span.showhide-fields, span.pblplus-edit{float:right; font-size:12px; font-weight:normal; color:#FFF; cursor:pointer; text-decoration:underline}
+
+/*
+table.gdadmin{border-collapse:collapse; border-spacing:0px; width:100%}
+table.gdadmin tr.headrow td{padding:4px 10px; background-color:#CCC; font-size:13px; font-weight:bold; border-spacing:0px}
+table.gdadmin tr.datarow td{padding:4px 10px; font-size:12px; vertical-align:top; border-bottom:1px dotted #CCC}
+
+table.form-table input[type="text"]{width:100%}
+table.form-table input[type="number"]{width:60px; margin-right:10px}
+table.form-table textarea{width:100%}
+table.form-table code{padding:10px; margin-top:5px; float:left}
+
+div.wrap h2.logo-title{line-height:80px; background-image:url(../images/praybox-plus-logo.png); background-position:left top; background-repeat:no-repeat; padding-left:85px}
+div.wrap h3 span.praybox-edit a{font-size:12px; font-weight:normal; margin-left:10px; cursor:pointer}
+div.wrap div.donateform{width:100%; background-color:#e6e6e6; border:1px solid #CCC}
+div.wrap div.donateform p{padding:0px 10px}
+div.wrap div.donateform form{width:120px; float:right}
+
+.wrap form.update{width:80%; margin:10px auto; padding:5px; background-color:#F0B2B2; border:1px solid #C00; text-align:center}
+.wrap form.update p{font-weight:bold; color:#C00}
+*/
